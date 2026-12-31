@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <style>
+      .guide { fill: none; stroke: #e0e0e0; stroke-width: 0.5; stroke-dasharray: 4,4; }
+      .safe-zone { fill: none; stroke: #b0b0ff; stroke-width: 0.5; stroke-dasharray: 2,2; }
+      .label { font-family: sans-serif; font-size: 8px; fill: #999; }
+    </style>
+  </defs>
+  <!-- Background -->
+  <rect width="300" height="300" fill="white"/>
+  <!-- Bleed guide -->
+  <rect class="guide" x="0" y="0" width="300" height="300"/>
+  <!-- Safe zone (10px margin) -->
+  <rect class="safe-zone" x="10" y="10" width="280" height="280"/>
+  <!-- Center crosshair -->
+  <line class="guide" x1="150" y1="0" x2="150" y2="300"/>
+  <line class="guide" x1="0" y1="150" x2="300" y2="150"/>
+  <!-- Labels -->
+  <text class="label" x="12" y="22">Safe Zone</text>
+  <text class="label" x="130" y="295">300 × 300</text>
+</svg>
