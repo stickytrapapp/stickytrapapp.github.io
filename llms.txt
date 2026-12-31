@@ -8,7 +8,6 @@
 
 - [Home](/): Sticker, label and Miron jar prices.
 - [Services](/services): What we design and print.
-- [The Trap Gallery](/the-trap-gallery): Past work.
 - [About](/about): Who we are and how proofs work.
 - [Contact](/contact): Call, text, visit or send a message.
 - [Cannabis Labels](/cannabis-labels): Jar sets, wraps, deli labels and tip bands.
